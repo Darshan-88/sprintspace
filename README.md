@@ -14,4 +14,9 @@ Built a responsive agile sprint board with editable tasks, stage transitions, st
 ## Interview topics
 State transitions, derived metrics, input validation, safe DOM rendering, localStorage, CSV escaping and responsive layouts.
 
-Deployment and browser testing pending.
+## Deployment
+Production: https://sprintspace-rho.vercel.app/
+
+Source: https://github.com/Darshan-88/sprintspace
+
+Vercel production READY. Footer links verified in source. Browser interactions, public HTTP access and mobile layout not independently tested.
